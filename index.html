@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>rudra — full stack developer</title>
+<meta name="description" content="Rudra's depot: a full stack developer portfolio where every container in the pile holds a piece of work.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<main class="stage" id="stage">
+  <div class="word" aria-hidden="true"><span class="rv" id="word">PROJECTS</span></div>
+  <canvas id="gl" aria-label="A pile of shipping containers. Each one opens a section of the portfolio."></canvas>
+
+  <header class="nav">
+    <a class="logo rv" href="/">rudra</a>
+    <nav class="links rv" aria-label="Main">
+      <a href="#work">work</a><a href="#about">about</a><a href="#process">process</a><a href="#contact">contact</a>
+    </nav>
+    <a class="talk rv" href="#contact">Let’s Talk ↗</a>
+  </header>
+
+  <div class="pill rv">Pick a container ↓</div>
+  <div class="eyebrow rv">Rudra’s Depot · 7 Containers · 2026</div>
+
+  <div class="card" id="card" aria-live="polite"></div>
+
+  <div class="sr" id="menu">
+    <!-- keyboard / screen reader access to the containers -->
+  </div>
+</main>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
